@@ -28,7 +28,6 @@ Estudiante de **Ingeniería en Sistemas y Tecnología de la Información** en la
 | [Cómputo paralelo con MPI](https://github.com/JaredMendez12/Proyecto) | Análisis de Steam Reviews secuencial vs paralelo y Ley de Amdahl | Python · mpi4py |
 | [Balanceo de carga dinámico](https://github.com/JaredMendez12/ProyectoCargaDinamica) | Compara 5 estrategias de balanceo Maestro–Trabajador; la dinámica es ~2.6× más rápida con nodos heterogéneos | Python · mpi4py |
 | [Laboratorio de privacidad](https://github.com/JaredMendez12/Ejemplos) · [demo](https://jaredmendez12.github.io/Ejemplos/) | Simulaciones interactivas de riesgos de privacidad en el celular | HTML · CSS · JavaScript |
-| [Amati](https://amati-8382f.web.app) | App de estudio con repetición espaciada para universitarios | Firebase |
 
 ## Otros proyectos
 
