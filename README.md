@@ -14,6 +14,7 @@ Estudiante de **Ingeniería en Sistemas y Tecnología de la Información** en la
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
@@ -22,7 +23,8 @@ Estudiante de **Ingeniería en Sistemas y Tecnología de la Información** en la
 | Proyecto | Qué hace | Stack |
 | --- | --- | --- |
 | [Calli: Llega a tu mesa](https://github.com/JaredMendez12/GameCalli) · [demo](https://jaredmendez12.github.io/GameCalli/) | Juego 3D del campus UVP que controlas con tu cuerpo frente a la cámara; mi módulo del proyecto Calli | Three.js · MediaPipe · Blender |
-| [API de gestión escolar](https://github.com/JaredMendez12/EscuelaBelleza) | API REST con tokens y permisos por rol: inscripciones, calificaciones, asistencias y pagos | Laravel 12 · Sanctum |
+| [Sistema de gestión escolar](https://github.com/JaredMendez12/EscuelaBelleza) | API REST con tokens y permisos por rol + app móvil con paneles para administrador, maestro y estudiante | Laravel 12 · Sanctum · Flutter |
+| [Apertronic](https://github.com/JaredMendez12/Apertronic) | Cerradura inteligente: el celular abre la puerta por Bluetooth, historial en Firebase y detección de anomalías | Flutter · Firebase · BLE · ESP32 |
 | [Dibuja con tus manos](https://github.com/JaredMendez12/dibujo) · [demo](https://jaredmendez12.github.io/dibujo/) | Dibujo y 18 efectos controlados con gestos de la mano frente a la cámara | JavaScript · MediaPipe |
 | [Cómputo paralelo con MPI](https://github.com/JaredMendez12/Proyecto) | Análisis de Steam Reviews secuencial vs paralelo y Ley de Amdahl | Python · mpi4py |
 | [Balanceo de carga dinámico](https://github.com/JaredMendez12/ProyectoCargaDinamica) | Compara 5 estrategias de balanceo Maestro–Trabajador; la dinámica es ~2.6× más rápida con nodos heterogéneos | Python · mpi4py |
