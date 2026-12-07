@@ -31,6 +31,7 @@ Estudiante de **Ingeniería en Sistemas y Tecnología de la Información** en la
 
 ## Otros proyectos
 
+- [Calli](https://calli-uvp.web.app/) — plataforma web en equipo para estudiantes de la UVP: mesas de estudio y botón de ayuda conectado al centro de apoyo psicológico (React, TypeScript, Firebase). Mi módulo es el juego [Calli: Llega a tu mesa](https://github.com/JaredMendez12/GameCalli).
 - **Ruta Puebla** — sistema de reservación de autobuses con selección de asientos (Laravel 12, Sanctum, SendGrid). Repositorio de equipo en GitLab.
 - **Sistema de videovigilancia con IA** — infraestructura de streaming con MediaMTX y Docker Compose y detección con YOLO (en desarrollo, equipo).
 - [Guía de inglés](https://github.com/JaredMendez12/Gu-a-Ingles) — app web sin conexión para practicar inglés.
