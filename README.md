@@ -1,6 +1,6 @@
 # Hola, soy Jared Méndez 👋
 
-Estudiante de **Ingeniería en Sistemas y Tecnología de la Información** en la Universidad del Valle de Puebla. Desarrollo aplicaciones web full stack con Laravel, React y Vue, y me interesan el backend, la infraestructura y el cómputo paralelo.
+Estudiante de **Ingeniería en Sistemas y Tecnología de la Información** en la Universidad del Valle de Puebla. Desarrollo aplicaciones web full stack con Laravel, React y Vue, y me interesan el backend, la infraestructura y el cómputo paralelo. Trabajo con agentes de programación con IA (Claude Code, Codex CLI, Gemini CLI) para planear, revisar y probar código.
 
 📍 Puebla, México · 🔎 Buscando prácticas profesionales en desarrollo web y backend · 💼 [LinkedIn](https://www.linkedin.com/in/jared-mendez-079520408/)
 
