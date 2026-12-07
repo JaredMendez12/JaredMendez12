@@ -14,7 +14,6 @@ Estudiante de **Ingeniería en Sistemas y Tecnología de la Información** en la
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
@@ -33,5 +32,5 @@ Estudiante de **Ingeniería en Sistemas y Tecnología de la Información** en la
 
 - [Calli](https://calli-uvp.web.app/) — plataforma web en equipo para estudiantes de la UVP: mesas de estudio y botón de ayuda conectado al centro de apoyo psicológico (React, TypeScript, Firebase). Mi módulo es el juego [Calli: Llega a tu mesa](https://github.com/JaredMendez12/GameCalli).
 - **Ruta Puebla** — sistema de reservación de autobuses con selección de asientos (Laravel 12, Sanctum, SendGrid). Repositorio de equipo en GitLab.
-- **Sistema de videovigilancia con IA** — infraestructura de streaming con MediaMTX y Docker Compose y detección con YOLO (en desarrollo, equipo).
+- **Sistema de videovigilancia con IA** — streaming de cámaras con MediaMTX y FFmpeg y detección con YOLO (en desarrollo, equipo).
 - [Guía de inglés](https://github.com/JaredMendez12/Gu-a-Ingles) — app web sin conexión para practicar inglés.
